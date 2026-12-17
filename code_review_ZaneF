@@ -1,0 +1,6 @@
+# Code review by Zane
+## What I like:
+# Every step has a Markdown cell explaining what it does and why - this makes reading the code very easy. Furthermore, the code checks ifself by raising errors where issues could come up.
+
+## What could be improved:
+# Cells 4 and 5 use three loops and two lists to find two files. In my opinion, this could be simplified by using glob feature. 
